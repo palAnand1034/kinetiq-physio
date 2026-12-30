@@ -12,7 +12,7 @@ export function ContactClosingCTA() {
             <p className="mt-4 max-w-2xl text-sm leading-6 text-brand-light/70 sm:text-base sm:leading-7">Use the demo enquiry form to share a sample message and see its local validation and feedback.</p>
           </div>
           <a href="#appointment-form" className="inline-flex min-h-12 w-fit items-center justify-center gap-2 rounded-full bg-brand-light px-6 py-3 text-sm font-semibold text-brand transition hover:-translate-y-0.5 hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-light focus-visible:ring-offset-4 focus-visible:ring-offset-brand motion-reduce:transform-none motion-reduce:transition-none">
-            Send a demo enquiry <ArrowUpRight aria-hidden="true" className="size-4" />
+            Open demo enquiry form <ArrowUpRight aria-hidden="true" className="size-4" />
           </a>
         </div>
       </Reveal>

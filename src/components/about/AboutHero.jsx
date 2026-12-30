@@ -22,7 +22,7 @@ export function AboutHero() {
           <p className="mt-6 max-w-xl text-base leading-7 text-foreground/65 sm:text-lg sm:leading-8">{aboutHero.description}</p>
           <div className="mt-8 flex flex-col gap-3 min-[420px]:flex-row">
             <Link to="/contact#appointment-form" className="group inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-brand px-6 py-3 text-sm font-semibold text-background shadow-lg shadow-brand/10 transition hover:-translate-y-0.5 hover:bg-brand/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-4 motion-reduce:transform-none motion-reduce:transition-none">
-              Start a conversation <ArrowUpRight aria-hidden="true" className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 motion-reduce:transition-none" />
+              View demo enquiry form <ArrowUpRight aria-hidden="true" className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 motion-reduce:transition-none" />
             </Link>
             <a href="#philosophy" className="group inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-brand/15 bg-background/85 px-6 py-3 text-sm font-semibold text-brand transition hover:border-brand/30 hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-4 motion-reduce:transition-none">
               Our philosophy <ArrowDownRight aria-hidden="true" className="size-4 transition-transform group-hover:translate-y-0.5 group-hover:translate-x-0.5 motion-reduce:transition-none" />

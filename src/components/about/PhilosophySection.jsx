@@ -17,7 +17,7 @@ export function PhilosophySection() {
           <p className="mt-6 text-base leading-7 text-foreground/65 sm:text-lg sm:leading-8">{aboutPhilosophy.description}</p>
           <p className="mt-4 text-sm leading-6 text-foreground/50">{aboutPhilosophy.supporting}</p>
           <Link to="/contact#appointment-form" className="group mt-7 inline-flex items-center gap-2 text-sm font-semibold text-brand focus-visible:rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand">
-            Start with a conversation <ArrowUpRight aria-hidden="true" className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 motion-reduce:transition-none" />
+            View demo enquiry form <ArrowUpRight aria-hidden="true" className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 motion-reduce:transition-none" />
           </Link>
         </Reveal>
 

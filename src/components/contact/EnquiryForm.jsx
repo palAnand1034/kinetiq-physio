@@ -56,7 +56,7 @@ export function EnquiryForm() {
       <div className="mx-auto grid max-w-[1440px] gap-10 px-5 sm:px-8 lg:grid-cols-[0.72fr_1.28fr] lg:gap-16 lg:px-12">
         <Reveal className="max-w-xl">
           <p className="text-xs font-bold uppercase tracking-[0.2em] text-brand">Enquiry form</p>
-          <h2 className="mt-5 font-heading text-3xl font-semibold leading-[1.07] tracking-[-0.05em] text-foreground sm:text-4xl lg:text-5xl">Book an appointment or send an enquiry.</h2>
+          <h2 className="mt-5 font-heading text-3xl font-semibold leading-[1.07] tracking-[-0.05em] text-foreground sm:text-4xl lg:text-5xl">Appointment and contact enquiry demo.</h2>
           <p className="mt-5 text-base leading-7 text-foreground/65 sm:text-lg sm:leading-8">A few details help shape a useful conversation. Only the browser validation and demo confirmation run here—nothing is transmitted to the centre.</p>
           <div className="mt-8 rounded-2xl border border-brand/10 bg-sage/65 p-5">
             <div className="flex items-start gap-3">
@@ -102,7 +102,7 @@ export function EnquiryForm() {
 
               <div className="sm:col-span-2">
                 <Label htmlFor="message" className="text-sm text-foreground">Message <span className="text-brand">*</span></Label>
-                <Textarea id="message" autoComplete="off" placeholder="What would you like the clinic to know?" aria-invalid={Boolean(errors.message)} aria-describedby={messageErrorId} disabled={isSubmitting} className="mt-2 min-h-36 resize-y rounded-xl border-brand/15 bg-background px-4 py-3 text-sm leading-6 focus-visible:ring-brand/25" {...register("message")} />
+                <Textarea id="message" autoComplete="off" placeholder="What would you include in a sample enquiry?" aria-invalid={Boolean(errors.message)} aria-describedby={messageErrorId} disabled={isSubmitting} className="mt-2 min-h-36 resize-y rounded-xl border-brand/15 bg-background px-4 py-3 text-sm leading-6 focus-visible:ring-brand/25" {...register("message")} />
                 <FieldError id="message-error" message={errors.message?.message} />
               </div>
 

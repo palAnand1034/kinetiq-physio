@@ -15,7 +15,7 @@ export function Footer() {
               <span className="font-heading text-lg font-extrabold tracking-[0.14em]">KINETIQ</span>
             </Link>
             <p className="mt-5 text-sm leading-6 text-background/70">Move better. Live stronger.</p>
-            <p className="mt-2 max-w-sm text-sm leading-6 text-background/60">A considered foundation for physiotherapy and rehabilitation. Centre details will be added when confirmed.</p>
+            <p className="mt-2 max-w-sm text-sm leading-6 text-background/60">KINETIQ is a fictional concept brand. Clinic, team, and contact details shown here are illustrative demo content.</p>
           </div>
 
           <div>
@@ -42,7 +42,7 @@ export function Footer() {
             <p className="mt-5 text-xs font-semibold uppercase tracking-[0.12em] text-background/50">Fictional demo details · sample social links on Contact</p>
             <div className="mt-4">
               <Link to="/contact#appointment-form" className="group inline-flex items-center gap-2 text-sm font-semibold text-brand-light hover:text-background focus-visible:rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-light">
-                Contact the centre
+                Open demo enquiry form
                 <ArrowUpRight aria-hidden="true" className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </Link>
             </div>
@@ -50,7 +50,7 @@ export function Footer() {
         </div>
 
         <div className="flex flex-col gap-2 pt-6 text-xs text-background/50 sm:flex-row sm:items-center sm:justify-between">
-          <span>© {new Date().getFullYear()} KINETIQ. All rights reserved.</span>
+          <span>© {new Date().getFullYear()} KINETIQ concept · Demonstration website</span>
           <span>Move better. Live stronger.</span>
         </div>
       </div>

@@ -23,10 +23,10 @@ export function IntroSection() {
             Your movement is personal. <span className="text-brand/65">Your care should be, too.</span>
           </h2>
           <p className="mt-6 text-base leading-7 text-foreground/65 sm:text-lg sm:leading-8">
-            KINETIQ is built around a simple idea: meaningful progress begins with listening. We want every step, stretch, and return to activity to feel clear, purposeful, and connected to what matters in your life.
+            KINETIQ is a fictional concept brand exploring a simple idea: movement support starts by listening. The clinic, services, team, and care details on this site are illustrative, not verified company information.
           </p>
           <p className="mt-4 text-sm leading-6 text-foreground/55">
-            This introduction describes the KINETIQ design direction; centre history, services, and care details will be confirmed with the clinic.
+            No real KINETIQ clinic or clinician information was supplied for this demonstration.
           </p>
           <Link to="/about" className="group mt-8 inline-flex items-center gap-2 text-sm font-semibold text-brand focus-visible:rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand">
             Discover our approach <ArrowUpRight aria-hidden="true" className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 motion-reduce:transition-none" />

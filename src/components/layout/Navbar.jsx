@@ -54,7 +54,7 @@ function AppointmentLink({ onClick, mobile = false }) {
 
   return (
     <Link to="/contact#appointment-form" onClick={onClick} className={classes}>
-      Book an appointment
+      Demo enquiry form
       <ArrowUpRight aria-hidden="true" className="size-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 motion-reduce:transition-none" />
     </Link>
   )

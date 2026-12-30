@@ -51,7 +51,7 @@ export function ClinicDetailsSection() {
           })}
         </Stagger>
         <Link to="/contact#appointment-form" className="group mt-8 inline-flex items-center gap-2 text-sm font-semibold text-brand focus-visible:rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand">
-          Ask us a question <ArrowUpRight aria-hidden="true" className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 motion-reduce:transition-none" />
+          View demo enquiry form <ArrowUpRight aria-hidden="true" className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 motion-reduce:transition-none" />
         </Link>
       </div>
     </section>

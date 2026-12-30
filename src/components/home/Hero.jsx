@@ -13,7 +13,7 @@ export function Hero() {
         <Reveal className="relative z-10 max-w-2xl" delay={0.04}>
           <div className="inline-flex items-center gap-2 rounded-full border border-brand/10 bg-white/70 px-3.5 py-2 text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-brand shadow-sm">
             <span className="size-1.5 rounded-full bg-brand" />
-            Physiotherapy · Rehabilitation
+            Fictional KINETIQ concept
           </div>
           <h1 className="mt-7 font-heading text-[clamp(2.75rem,7.4vw,6.25rem)] font-semibold leading-[0.96] tracking-[-0.075em] text-brand">
             <span className="block">Move with</span>
@@ -26,7 +26,7 @@ export function Hero() {
           </p>
           <div className="mt-8 flex flex-col gap-3 min-[420px]:flex-row">
             <Link to="/contact#appointment-form" className="group inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-brand px-6 py-3 text-sm font-semibold text-background shadow-lg shadow-brand/10 transition duration-200 hover:-translate-y-0.5 hover:bg-brand/90 hover:shadow-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-4 motion-reduce:transform-none motion-reduce:transition-none">
-              Start a conversation
+              View demo enquiry form
               <ArrowUpRight aria-hidden="true" className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 motion-reduce:transition-none" />
             </Link>
             <a href="#services" className="group inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-brand/15 bg-background/80 px-6 py-3 text-sm font-semibold text-brand transition hover:border-brand/35 hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-4">

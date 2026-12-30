@@ -1,5 +1,5 @@
 export const contactHero = {
-  eyebrow: "Start a conversation",
+  eyebrow: "Fictional KINETIQ concept brand",
   title: "A first conversation starts with a hello.",
   description: "Share a little about what you have in mind. The contact details and form on this page are fictional demo content; form entries are checked in your browser and are not sent or stored.",
 }

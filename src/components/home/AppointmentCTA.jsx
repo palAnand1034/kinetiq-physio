@@ -12,10 +12,10 @@ export function AppointmentCTA() {
           <div className="max-w-3xl">
             <p className="text-xs font-bold uppercase tracking-[0.2em] text-brand-light">Your next step</p>
             <h2 className="mt-5 font-heading text-3xl font-semibold leading-[1.06] tracking-[-0.05em] sm:text-4xl lg:text-6xl">Let’s talk about what movement means to you.</h2>
-            <p className="mt-5 max-w-xl text-base leading-7 text-background/70 sm:text-lg sm:leading-8">Reach out with an appointment enquiry and take the first step toward a more considered conversation.</p>
+            <p className="mt-5 max-w-xl text-base leading-7 text-background/70 sm:text-lg sm:leading-8">Preview the illustrative enquiry form. It does not contact a clinic, send information, or book an appointment.</p>
           </div>
           <Link to="/contact#appointment-form" className="group inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-brand-light px-6 py-3 text-sm font-semibold text-brand shadow-lg shadow-black/10 transition duration-200 hover:-translate-y-0.5 hover:bg-[#C8EBD9] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-background focus-visible:ring-offset-4 focus-visible:ring-offset-brand motion-reduce:transform-none motion-reduce:transition-none">
-            Make an enquiry
+            Open demo enquiry form
             <ArrowUpRight aria-hidden="true" className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 motion-reduce:transition-none" />
           </Link>
         </div>

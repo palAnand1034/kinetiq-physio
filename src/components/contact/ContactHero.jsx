@@ -13,7 +13,7 @@ export function ContactHero() {
           <h1 className="mt-5 max-w-[13ch] font-heading text-[clamp(2.8rem,6.5vw,5.5rem)] font-semibold leading-[0.98] tracking-[-0.07em] text-brand">{contactHero.title}</h1>
           <p className="mt-6 max-w-2xl text-base leading-7 text-foreground/65 sm:text-lg sm:leading-8">{contactHero.description}</p>
           <a href="#appointment-form" className="group mt-8 inline-flex min-h-12 items-center gap-2 rounded-full bg-brand px-6 py-3 text-sm font-semibold text-background shadow-lg shadow-brand/10 transition hover:-translate-y-0.5 hover:bg-brand/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-4 motion-reduce:transform-none motion-reduce:transition-none">
-            Write an enquiry
+            View demo enquiry form
             <ArrowDownRight aria-hidden="true" className="size-4 transition-transform group-hover:translate-y-0.5 group-hover:translate-x-0.5 motion-reduce:transition-none" />
           </a>
         </Reveal>
